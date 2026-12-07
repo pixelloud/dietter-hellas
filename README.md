@@ -1,2 +1,0 @@
-# dietter-hellas
-dietter hellas
